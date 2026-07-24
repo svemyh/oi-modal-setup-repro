@@ -1,0 +1,9 @@
+{
+  "name": "oi-modal-setup-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Throwaway repo for a Modal cold-boot repro; not a real project.",
+  "dependencies": {
+    "lodash": "4.17.21"
+  }
+}
